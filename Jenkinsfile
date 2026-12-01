@@ -11,7 +11,7 @@ pipeline {
            }
        }
 
-       stages('Verfiy Environment') {
+       stage('Verfiy Environment') {
             steps {
                 sh 'java -version'
                 sh 'git --version'
@@ -19,7 +19,7 @@ pipeline {
             }
        }
        
-       stages('Build') {
+       stage('Build') {
             steps {
                 sh 'mvn clean compile'
             }
